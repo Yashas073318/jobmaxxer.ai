@@ -1,0 +1,20 @@
+{
+  "name": "jobhunter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension that extracts resume data and autofills SWE/SDE job applications.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "esbuild": "^0.21.5",
+    "jsdom": "^29.1.1",
+    "typescript": "^5.5.4",
+    "vitest": "^4.1.9"
+  }
+}
